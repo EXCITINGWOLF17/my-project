@@ -12,9 +12,9 @@
         <fieldset>
             <legend>Login Form</legend>
             <label for="username">Username:</label><br>
-            <input type="text" placeholder="Enter your username" id="username" name="username" required><br>
+            <input type="text" placeholder="Enter your username" id="username" name="username" required minlength="3" maxlength="20"><br>
             <label for="age">Age:</label><br>
-            <input type="number" placeholder="Enter your age" id="age" name="age" required><br>
+            <input type="number" placeholder="Enter your age" id="age" name="age" required min="0" max="120"><br>
             <label for="gender">gender</label><br>
             <input type="radio" id="male" name="gender" value="male" required>
             <label for="male">Male</label><br>
