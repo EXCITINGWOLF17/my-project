@@ -1,0 +1,50 @@
+/* descendent selector */
+/* div p */
+/* space */
+.container p {
+    color: red;
+}
+
+/* child selector */
+/* div >p */
+/* direct child selector */
+.card>p {
+    color: green;
+
+}
+/* general sibling(~) */
+h1+p {
+    color: orange;
+}
+h4 ~ p{
+    color:aqua;
+    font-size: 50px ;
+}
+/* attribute selector */
+/* selector arrtibutename=value*/
+
+div[title="this is only thank u"]{
+    background-color: tomato;
+    padding: 10px 20px;
+}
+/* hover effect */
+#container{
+    height: 300px;
+    width: 300px;
+    background-color: palegreen;
+    border-radius: 50px;
+    box-shadow: 4px 4px 8px rgb(9, 18, 19);
+    padding:50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 2s  transform;
+    perspective: 500px;
+}
+#container:hover{
+    transform: scale(1.5) rotate3d(1 ,2 ,1 360 deg);
+    font-size: 80px;
+    color:burlywood;
+    /* back-ground color: darkorange */
+    background: radial-gradient(red,green,blue,yellow);
+}
